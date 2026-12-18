@@ -1,1 +1,14 @@
-{"name":"wander-preview-test","private":true,"scripts":{"dev":"node server.js"}}
+{
+  "name": "wander-test",
+  "private": true,
+  "scripts": {
+    "dev": "bun install --frozen-lockfile && bun server.js",
+    "build": "bun build src/main.tsx --outdir dist --minify",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "lucide-react": "0.575.0",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  }
+}
